@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ushashi Bhattacharjee - Portfolio</title>
+    <style>
+        @page {
+            margin: 0.75in;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: white;
+            padding: 40px;
+            max-width: 8.5in;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 36px;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        
+        .subtitle {
+            font-size: 18px;
+            color: #7f8c8d;
+            margin-bottom: 15px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            color: #34495e;
+        }
+        
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        section {
+            margin-bottom: 30px;
+            page-break-inside: avoid;
+        }
+        
+        h2 {
+            font-size: 24px;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        h3 {
+            font-size: 18px;
+            color: #34495e;
+            margin-bottom: 5px;
+        }
+        
+        .position {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 8px;
+        }
+        
+        .title {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .date {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+        
+        .location {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 6px;
+            color: #34495e;
+        }
+        
+        .education-item, .experience-item, .publication-item {
+            margin-bottom: 20px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        
+        .skill-category {
+            margin-bottom: 10px;
+        }
+        
+        .skill-category strong {
+            color: #2c3e50;
+        }
+        
+        .highlight-box {
+            background: #ecf0f1;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            margin-bottom: 15px;
+        }
+        
+        .publication-item {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        .award-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            padding: 8px;
+            background: #f8f9fa;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+            }
+            
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>USHASHI BHATTACHARJEE</h1>
+        <div class="subtitle">Concurrent BS/MS Student | Bioinformatics & Mechanical Engineering | AI/ML Researcher</div>
+        <div class="contact-info">
+            <span>📧 ushashi@iastate.edu</span>
+            <span>📱 +1 (515)-441-3309</span>
+            <span><a href="https://linkedin.com/in/ushashi">LinkedIn</a></span>
+            <span><a href="#">Google Scholar</a></span>
+            <span><a href="#">ResearchGate</a></span>
+        </div>
+    </header>
+
+    <section>
+        <h2>Professional Summary</h2>
+        <div class="highlight-box">
+            Concurrent BS/MS student pursuing B.Sc in Bioinformatics and Computational Biology and M.S. in Mechanical Engineering at Iowa State University with extensive research experience in AI/ML applications, computer vision, and sustainable systems analysis. Proven track record with 7 peer-reviewed publications and multiple awards including 1st place at George Washington Carver Poster Challenge. Expertise in Python, R, MATLAB, and advanced machine learning techniques with focus on real-world applications in healthcare, agriculture, and environmental sustainability. Uniquely positioned at the intersection of biological sciences and engineering to develop innovative computational solutions.
+        </div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="education-item">
+            <div class="position">
+                <h3>Concurrent BS/MS Program</h3>
+                <span class="date">Aug 2023 – Present</span>
+            </div>
+            <div class="location">Iowa State University, Iowa, USA</div>
+            <ul>
+                <li><strong>Bachelor of Science:</strong> Bioinformatics and Computational Biology</li>
+                <li><strong>Master of Science:</strong> Mechanical Engineering</li>
+                <li>Dean's List (Fall 2024)</li>
+                <li>LAS Dean's High Impact Award for Undergraduate Research (Spring 2023)</li>
+                <li>1st Place - George Washington Carver 'I Can' Poster Challenge (Spring 2025)</li>
+            </ul>
+        </div>
+        
+        <div class="education-item">
+            <div class="position">
+                <h3>Bachelor of Science in Biochemistry and Biotechnology</h3>
+                <span class="date">Jan 2023 – May 2023</span>
+            </div>
+            <div class="location">Minnesota State University Moorhead, Minnesota, USA</div>
+            <ul>
+                <li>Dean's List (Spring 2023)</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Research Experience</h2>
+        
+        <div class="experience-item">
+            <div class="position">
+                <span class="title">Undergraduate Research Assistant</span>
+                <span class="date">May 2025 – Present</span>
+            </div>
+            <h3>Integrated Design and Engineering Analysis Laboratory (IDEA Lab)</h3>
+            <div class="location">Iowa State University, Iowa, USA</div>
+            <ul>
+                <li>Automating Atomic Force Microscopy (AFM) workflows using GUI scripting and model-assisted optimization</li>
+                <li>Developing few-shot object detection techniques for microscopic defect classification in nanostructures</li>
+                <li>Integrating LLM-driven suggestions for AFM imaging accuracy and tip parameter tuning</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="position">
+                <span class="title">Undergraduate Researcher</span>
+                <span class="date">Apr 2025 – Present</span>
+            </div>
+            <h3>Dior Kelley Lab</h3>
+            <div class="location">Iowa State University, Iowa, USA</div>
+            <ul>
+                <li>Identifying plant shoots and kernels using machine learning models for agricultural applications</li>
+                <li>Contributing to image-based phenotyping techniques for crop trait detection</li>
+                <li>Managing data annotation, model training, and evaluation pipelines</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="position">
+                <span class="title">Undergraduate Research Assistant</span>
+                <span class="date">May 2024 – Mar 2025</span>
+            </div>
+            <h3>Sustainable Energy Systems Analysis Lab (SESA)</h3>
+            <div class="location">Iowa State University, Iowa, USA</div>
+            <ul>
+                <li>Implemented Python and MATLAB algorithms for material pricing forecasting using structural data</li>
+                <li>Conducted comprehensive review of sustainable aviation fuel (SAF) policies and market incentives</li>
+                <li>Analyzed biochemical strategies in anaerobic digestion for process efficiency evaluation</li>
+                <li>Developed AI-driven waste sorting system using LLaMA 3.2 Vision for sustainable waste management</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="position">
+                <span class="title">Undergraduate Researcher</span>
+                <span class="date">Dec 2023 – Apr 2024</span>
+            </div>
+            <h3>Model Optimization Development Evaluation Libraries Software (MODELS Lab)</h3>
+            <div class="location">Iowa State University, Iowa, USA</div>
+            <ul>
+                <li>Developed climate-based software tools using Python for agricultural process modeling and optimization</li>
+                <li>Created web-based application for real-time video compression using H.266 encoding</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Technical Experience</h2>
+        
+        <div class="experience-item">
+            <div class="position">
+                <span class="title">Reviewer</span>
+                <span class="date">Jan 2025 – May 2025</span>
+            </div>
+            <h3>LatinX in Computer Vision (LatinX in CVPR 2025) Workshop</h3>
+            <div class="location">Tennessee, USA</div>
+            <ul>
+                <li>Reviewed technical submissions in computer vision and AI research</li>
+                <li>Provided constructive feedback ensuring academic quality and supporting diversity in research</li>
+                <li>Upheld rigorous scientific standards in peer-review process</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="position">
+                <span class="title">REU-TrACE Intern</span>
+                <span class="date">May 2025 – August 2025</span>
+            </div>
+            <h3>Translational AI Center (TrAC)</h3>
+            <div class="location">Iowa State University, Iowa, USA</div>
+            <ul>
+                <li>Contributing to AI research projects with real-world applications</li>
+                <li>Participating in comprehensive bootcamp on machine learning, data science, and professional development</li>
+                <li>Engaging with industry through site visits to tech companies and research centers</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Featured Projects</h2>
+        
+        <div class="experience-item">
+            <h3>Zero-Shot Learning for Panic Attack Assessment</h3>
+            <div class="date">Fall 2024</div>
+            <ul>
+                <li>Utilized pre-trained LLaMA 3.2 Vision for severity assessment without domain-specific fine-tuning</li>
+                <li>Developed computational framework inferring Panic Score (1-10) based on lifestyle and demographic data</li>
+                <li>Evaluated model performance against expert assessments using Pearson correlation coefficient</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <h3>Healthcare Mobile Application for Bangladesh</h3>
+            <div class="date">Fall 2024</div>
+            <ul>
+                <li>Developed skin disease framework combining questionnaires and sensor data for health assessment</li>
+                <li>Integrated longitudinal sensor-based data collection to address recall bias limitations</li>
+                <li>Designed for deployment in Bangladesh supporting healthcare research initiatives</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <h3>Discovery and Isolation of Phage Huraira</h3>
+            <div class="date">Spring 2023</div>
+            <ul>
+                <li>Characterized Siphoviridae family phage with long, flexible, non-contractile tail</li>
+                <li>Isolated at -12°C indicating potential cold environment adaptations</li>
+                <li>Conducted research on genome sequencing and genetic composition analysis</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Selected Publications</h2>
+        
+        <div class="publication-item">
+            <strong>Bhattacharjee, U.</strong>, Roy, T., Bhattacharjee, T., Saha, U., Chakraborty, S., Roy, A. (2025). EmissAI: LLM-Powered Analysis of Carbon Footprint. <em>2025 AIChE Annual Meeting</em>, Boston, MA.
+        </div>
+        
+        <div class="publication-item">
+            <strong>Bhattacharjee, U.</strong>, Mba-Wright, M. (2025). AI-Driven Waste Sorting with Llama 3.2 Vision for Sustainable Management. <em>2025 AIChE Annual Meeting</em>, Boston, MA.
+        </div>
+        
+        <div class="publication-item">
+            <strong>Bhattacharjee, U.</strong>, Roy, T. (2025). Federated In-Context Prompt Selection for Multi-Modal 3D Dental Imaging: A Theoretical Framework with Privacy-Preserving Guarantees. <em>ODIN 2025: Oral and Dental Image aNalysis Workshop</em>.
+        </div>
+        
+        <div class="publication-item">
+            <strong>Bhattacharjee, U.</strong>, Roy, T., Chakravorty Pretom, S., Shawon, A. K., Chakraborty, S., Roy, A. (2025). LLamaHealth: Assessing LLMA's Performance in Multi-Class Healthcare Test Result Prediction. <em>8th International Conference on Engineering Research, Innovation and Education (ICERIE 2025)</em>, Bangladesh. DOI: 10.13140/RG.2.2.22632.38406
+        </div>
+        
+        <div class="publication-item">
+            Chakraborty, S., <strong>Bhattacharjee, U.</strong>, Roy, T. (2024). AI-Driven Food Price Inflation Prediction and Country Clustering via LLMs. <em>Norman Borlaug Poster Competition</em>, Iowa State University. DOI: 10.13140/RG.2.2.24812.48007
+        </div>
+        
+        <p style="margin-top: 10px; font-style: italic; color: #7f8c8d;">Total: 7 peer-reviewed publications</p>
+    </section>
+
+    <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <strong>Programming Languages:</strong> Python, R, MATLAB, Java, C++, SQL, JavaScript, HTML/CSS
+            </div>
+            <div class="skill-category">
+                <strong>Data Analysis Tools:</strong> Jupyter, Pandas, NumPy, BLAST, Tableau, Power BI, STATA, Excel
+            </div>
+            <div class="skill-category">
+                <strong>AI/ML Expertise:</strong> Few-shot Learning, Computer Vision, Data Annotation, Model Evaluation
+            </div>
+            <div class="skill-category">
+                <strong>Software Development:</strong> GUI Scripting, Web App Development, Real-time Video Processing (H.266)
+            </div>
+            <div class="skill-category">
+                <strong>Bioinformatics:</strong> Genomic Analysis, Protein Structure Prediction, NGS Data Handling
+            </div>
+            <div class="skill-category">
+                <strong>Research Skills:</strong> Data Analysis, Literature Review, Scientific Writing, Peer Review
+            </div>
+            <div class="skill-category">
+                <strong>Microscopy:</strong> AFM Workflow Automation, Imaging Parameter Tuning
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Awards & Honors</h2>
+        <div class="award-item">
+            <span>🏆 1st Place - George Washington Carver 'I Can' Poster Challenge (CALS, Iowa State University)</span>
+            <span>Spring 2025</span>
+        </div>
+        <div class="award-item">
+            <span>🎓 LAS Dean's High Impact Award for Undergraduate Research</span>
+            <span>Spring 2023</span>
+        </div>
+        <div class="award-item">
+            <span>📚 Dean's List, Iowa State University</span>
+            <span>Fall 2024</span>
+        </div>
+        <div class="award-item">
+            <span>📚 Dean's List, Minnesota State University Moorhead</span>
+            <span>Spring 2023</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Community Engagement</h2>
+        <div class="experience-item">
+            <div class="position">
+                <span class="title">Undergraduate Research Volunteer of Neuroscience</span>
+                <span class="date">05/2023–06/2023</span>
+            </div>
+            <div class="location">Minnesota State University, Moorhead</div>
+        </div>
+        
+        <div class="experience-item">
+            <div class="position">
+                <span class="title">Student Volunteer - Feed My Starving Children</span>
+                <span class="date">01/2023–05/2023</span>
+            </div>
+        </div>
+        
+        <div class="experience-item">
+            <div class="position">
+                <span class="title">Student Volunteer - Student Health and Wellness</span>
+                <span class="date">01/2024–05/2024</span>
+            </div>
+            <div class="location">Iowa State University</div>
+        </div>
+    </section>
+
+    <footer style="margin-top: 40px; text-align: center; color: #7f8c8d; font-size: 12px; border-top: 1px solid #ecf0f1; padding-top: 20px;">
+        <p>Portfolio | Ushashi Bhattacharjee | Updated December 2025</p>
+    </footer>
+</body>
+</html>
